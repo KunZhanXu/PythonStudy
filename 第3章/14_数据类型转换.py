@@ -1,8 +1,8 @@
 # 使用str()将指定数据转换为字符串。
-result1 = str(18)
-result2 = str(75.6)
-result3 = str(1.8e3)
-result4 = str(12_000)
+# result1 = str(18)
+# result2 = str(75.6)
+# result3 = str(1.8e3)
+# result4 = str(12_000)
 #
 # print(type(result1),result1)
 # print(type(result2),result2)
@@ -10,10 +10,10 @@ result4 = str(12_000)
 # print(type(result4),result4)
 
 # 使用int()将指定数据转换为整型。
-# result1 = int(15.6)
-# result2 = int('79')
-# result3 = int('   79   ')
-# result4 = int(48)
+result1 = int(15.6)
+result2 = int('79')
+result3 = int('   79   ')
+result4 = int(48)
 
 # 以下是错误示例
 # int('   7 9   ')
@@ -21,10 +21,10 @@ result4 = str(12_000)
 # int('79个')
 # int('15.6')
 
-# print(type(result1),result1)
-# print(type(result2),result2)
-# print(type(result3),result3)
-# print(type(result4),result4)
+print(type(result1),result1)
+print(type(result2),result2)
+print(type(result3),result3)
+print(type(result4),result4)
 
 # 使用float()将指定数据转换为浮点型。
 # result1 = float(18)
